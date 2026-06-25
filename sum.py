@@ -1,1 +1,8 @@
 print("moiez")
+print("moiez")
+print("moiez")
+print("moiez")
+print("moiez")
+print("moiez")
+print("moiez")
+print("moiez")
